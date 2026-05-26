@@ -1,0 +1,17 @@
+=== GROUP A: NORMAL REGIME ===
+ noise  alpha     dt    best_dist  best_ks_pvalue     best_aic  n_transitions
+ white    1.0  0.010  weibull_min        0.944788  2939.712623            165
+ white    1.0  0.001        expon        0.939840  3859.542098            172
+  blue    5.0  0.010        gamma        0.829953  3579.359873            204
+
+=== GROUP B: HEAVY-TAIL REGIME ===
+ noise  alpha    dt  best_dist  best_ks_pvalue       best_aic  n_transitions
+ black    5.0  0.05  student_t    0.000000e+00 -110299.068582          17327
+ white    1.0  0.05  genpareto    6.262265e-01    1998.931936            132
+   red    0.5  0.05     cauchy    7.157365e-21   11558.787750           1294
+
+=== GROUP C: INTERMEDIATE REGIME ===
+ noise  alpha    dt best_dist  best_ks_pvalue      best_aic  n_transitions
+ white    1.0  0.10   lognorm        0.939685   1888.908138            138
+ white    3.0  0.01   lognorm        0.247369  24186.808996           1857
+ white    2.0  0.01   lognorm        0.212168  13461.281438            937
